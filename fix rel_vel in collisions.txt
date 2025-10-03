@@ -1,0 +1,13 @@
+fix rel_vel in collisions
+
+tinker with sizes of blocks, sling, birds
+
+add themes
+
+problem with very fast speed pass through walls
+
+health updates before ground friction
+
+friction only propagates downwards
+
+thinka bout collision between diff birds
